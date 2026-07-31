@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Resume Analyzer</title>
+</head>
+<body>
+
+    <h1>Smart Resume Analyzer</h1>
+
+    <form action="/" method="POST" enctype="multipart/form-data">
+
+        <label>Select Job Role:</label><br><br>
+
+        <select name="role">
+            <option>Python Developer</option>
+            <option>Java Developer</option>
+            <option>Data Scientist</option>
+            <option>Web Developer</option>
+        </select>
+
+        <br><br>
+
+        <label>Upload Resume:</label><br><br>
+        <input type="file" name="resume">
+
+        <br><br>
+
+        <button type="submit">Analyze Resume</button>
+
+    </form>
+
+</body>
+</html>
